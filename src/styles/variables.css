@@ -1,0 +1,86 @@
+/* ==========================================================================
+   DESIGN TOKENS — troque aqui a identidade visual de cada loja.
+   ========================================================================== */
+:root {
+  /* Paleta */
+  --c-black: #050505;
+  --c-graphite: #171717;
+  --c-graphite-2: #0e0e0e;
+  --c-silver: #c5c7c9;
+  --c-metal: #a7a9ac;
+  --c-champagne: #c5a46d;
+  --c-ivory: #f3f0ea;
+
+  /* Papéis semânticos */
+  --bg: var(--c-black);
+  --bg-raised: var(--c-graphite-2);
+  --bg-panel: var(--c-graphite);
+  --text: var(--c-ivory);
+  --text-muted: rgba(243, 240, 234, 0.66); /* ≈ 8:1 sobre #050505 */
+  --text-faint: rgba(243, 240, 234, 0.5); /* ≈ 5.3:1 — apenas textos auxiliares */
+  --accent: var(--c-champagne);
+  --line: rgba(243, 240, 234, 0.12);
+  --line-strong: rgba(243, 240, 234, 0.28);
+  --danger: #e38b7a;
+  --info: #a9c2d6;
+
+  /* Tipografia */
+  --f-display: 'Cormorant Garamond', 'Times New Roman', serif;
+  --f-sans: 'Jost', 'Helvetica Neue', Arial, sans-serif;
+
+  --fs-hero: clamp(3.2rem, 9.2vw, 9.6rem);
+  --fs-display: clamp(2.6rem, 6vw, 6rem);
+  --fs-h1: clamp(2.4rem, 4.6vw, 4.6rem);
+  --fs-h2: clamp(2rem, 3.4vw, 3.4rem);
+  --fs-h3: clamp(1.5rem, 2.2vw, 2.1rem);
+  --fs-lead: clamp(1.06rem, 1.3vw, 1.25rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-label: 0.72rem;
+
+  --tracking-label: 0.3em;
+  --tracking-wide: 0.18em;
+
+  /* Espaçamento (ritmo de 8 pt) */
+  --s-1: 0.5rem;
+  --s-2: 1rem;
+  --s-3: 1.5rem;
+  --s-4: 2rem;
+  --s-5: 3rem;
+  --s-6: 4rem;
+  --s-7: 6rem;
+  --s-8: 8rem;
+  --s-9: 11rem;
+  --section-y: clamp(6rem, 12vw, 11rem);
+
+  /* Layout */
+  --container: 1440px;
+  --gutter: clamp(1.25rem, 4vw, 4rem);
+  --header-h: 76px;
+  --measure: 62ch;
+
+  /* Camadas */
+  --z-canvas: 0;
+  --z-overlay: 10;
+  --z-header: 30;
+  --z-menu: 40;
+  --z-toast: 50;
+
+  /* Movimento — tokens para UI (100/150/200/300 ms).
+     Exceção documentada: revelações editoriais de conteúdo usam --motion-reveal
+     (não se aplica a elementos de interface). */
+  --motion-100: 100ms;
+  --motion-150: 150ms;
+  --motion-200: 200ms;
+  --motion-300: 300ms;
+  --motion-reveal: 900ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-h: 64px;
+  }
+}
